@@ -8,7 +8,7 @@ It is specifically configured to provide the Ollama container with the necessary
 
 - **Docker and Docker Compose:** Must be installed on your system.
 - **AMD GPU:** A supported AMD graphics card.
-- **ROCm Drivers:** The appropriate ROCm user-space drivers must be installed on the host system. This setup was tested on Fedora 42 with the `rocm-hip`, `rocm-opencl`, and `rocm-smi-lib` packages installed.
+- **ROCm Drivers:** The appropriate ROCm user-space drivers must be installed on the host system. This setup was tested on Fedora 43 with the `rocm-hip`, `rocm-opencl`, and `rocm-smi-lib` packages installed.
 
 ## Getting Started
 
@@ -21,7 +21,7 @@ It is specifically configured to provide the Ollama container with the necessary
 2.  **Start the Services:**
     Run the following command from within the project directory:
     ```bash
-    docker-compose up -d
+    docker compose up -d
     ```
     This will pull the official Ollama (ROCm version) and Open WebUI images and start both services in the background.
 
